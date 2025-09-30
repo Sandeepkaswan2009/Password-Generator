@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="main.css">
+    <!-- <link rel="stylesheet" href="second.css"> -->
+    <title>Document</title>
+  </head>
+
+  <body>
+    <section id="container">
+      <h1>Password Generator</h1>
+
+      <div id="result_container">
+        <input readonly placeholder="Password" id="result" />
+        <button id="dataCopy">
+          <span id="copymsg" class="unactive"></span>
+          <i class="ri-file-copy-line"></i>
+        </button>
+      </div>
+
+      <div id="input_container">
+        <!-- password length -->
+        <div id="length_container">
+            <p>Password Length</p>
+            <p id="length">0</p>
+        </div>
+        <!-- slider -->
+        <input type="range" min="1" max="20" step="1" id="slider">
+
+        <!-- checkboxes -->
+        <div>
+            <input type="checkbox" name="uppercase" id="uppercase">
+            <label for="uppercase">Include Uppercase Laters</label>
+        </div>
+        <div>
+            <input type="checkbox" name="lowercase" id="lowercase">
+            <label for="lowercase">Include Lowercase Laters</label>
+        </div>
+        <div>
+            <input type="checkbox" name="numbers" id="numbers">
+            <label for="numbers">Include Numbers</label>
+        </div>
+        <div>
+            <input type="checkbox" name="symbols" id="symbols">
+            <label for="symbols">Include Symbols</label>
+        </div>
+
+        <!-- strength -->
+        <div id="password_strength">
+            <p>Strength</p>
+            <div id="strength_indicator"></div>
+        </div>
+
+        <!-- generate btn -->
+        <button id="generate">Generate Password</button>
+      </div>
+    </section>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
